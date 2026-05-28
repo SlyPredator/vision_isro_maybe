@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+*.jpg
+*.jpeg
+*.png
+*.mp4
+seeds_*/

@@ -1,0 +1,15 @@
+class TrackingConfig:
+    def __init__(self, **kwargs):
+        self.input_width = kwargs.get('input_width', 640)
+        self.input_height = kwargs.get('input_height', 360)
+        self.acquisition_scale = kwargs.get('acquisition_scale', 0.5)
+        self.max_features = kwargs.get('max_features', 500)
+        self.fast_threshold = kwargs.get('fast_threshold', 12)
+        self.min_match_count = kwargs.get('min_match_count', 18)
+        self.min_inliers = kwargs.get('min_inliers', 12)
+        self.match_ratio = kwargs.get('match_ratio', 0.78)
+        self.reacquire_interval = kwargs.get('reacquire_interval', 8)
+        self.local_search_scale = kwargs.get('local_search_scale', 2.0)
+        self.max_lost_frames = kwargs.get('max_lost_frames', 20)
+        self.tracker_name = kwargs.get('tracker_name', "mosse")
+        self.display = kwargs.get('display', False)
